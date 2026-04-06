@@ -4,4 +4,17 @@
   <artifactId>MakyMyTripAutomation</artifactId>
   <version>0.0.1-SNAPSHOT</version>
   <name>MakyMyTripAutomation</name>
+  <properties>
+  <maven.compiler.source>11</maven.compiler.source>
+  <maven.compiler.target>11</maven.compiler.target>
+  </properties>
+  <dependencies>
+ <dependency>
+    <groupId>org.seleniumhq.selenium</groupId>
+    <artifactId>selenium-java</artifactId>
+    <version>4.41.0</version>
+    <scope>compile</scope>
+</dependency>
+  
+  </dependencies>
 </project>
